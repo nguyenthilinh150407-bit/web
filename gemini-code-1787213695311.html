@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới Thiệu Bản Thân</title>
+    <style>
+        /* Cấu hình giao diện chung */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+            display: flex;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+        }
+
+        /* Đầu trang (Header) */
+        header {
+            background: linear-gradient(135deg, #4f46e5, #06b6d4);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            border: 4px solid white;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            margin-bottom: 5px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* Nội dung chính */
+        .content {
+            padding: 30px;
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            font-size: 1.3rem;
+            color: #4f46e5;
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+        }
+
+        /* Danh sách kỹ năng */
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            list-style: none;
+        }
+
+        .skills-list li {
+            background: #e0e7ff;
+            color: #3730a3;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-weight: 500;
+            font-size: 0.9rem;
+        }
+
+        /* Danh sách liên hệ */
+        .contact-info p {
+            margin-bottom: 8px;
+        }
+
+        .contact-info a {
+            color: #4f46e5;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        /* Chân trang */
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #f9fafb;
+            color: #6b7280;
+            font-size: 0.85rem;
+            border-top: 1px solid #e5e7eb;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <img src="https://via.placeholder.com/150" alt="Ảnh đại diện">
+            <h1>Tên Của Bạn</h1>
+            <p>Lập trình viên / Thiết kế / Nghề nghiệp của bạn</p>
+        </header>
+
+        <div class="content">
+            <section>
+                <h2>Giới Thiệu</h2>
+                <p>
+                    Xin chào! Tôi là một người đam mê công nghệ và sáng tạo. Tôi thích tìm tòi những giải pháp mới để giải quyết vấn đề và luôn sẵn sàng học hỏi những kiến thức mới mỗi ngày.
+                </p>
+            </section>
+
+            <section>
+                <h2>Kỹ Năng</h2>
+                <ul class="skills-list">
+                    <li>HTML & CSS</li>
+                    <li>JavaScript</li>
+                    <li>Giao tiếp</li>
+                    <li>Làm việc nhóm</li>
+                    <li>Giải quyết vấn đề</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Liên Hệ</h2>
+                <div class="contact-info">
+                    <p><strong>Email:</strong> your-email@example.com</p>
+                    <p><strong>Điện thoại:</strong> 0123 456 789</p>
+                    <p><strong>GitHub:</strong> <a href="#" target="_blank">github.com/tentaikhoan</a></p>
+                    <p><strong>LinkedIn:</strong> <a href="#" target="_blank">linkedin.com/in/tentaikhoan</a></p>
+                </div>
+            </section>
+        </div>
+
+        <footer>
+            © 2026 Tên Của Bạn. All rights reserved.
+        </footer>
+    </div>
+
+</body>
+</html>
